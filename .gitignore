@@ -63,3 +63,8 @@ Thumbs.db
 .env.development.local
 .env.test.local
 .env.production.local
+
+# 데이터 파일은 저장소에 올리지 않는다
+data/**/*.xlsx
+data/**/*.xls
+data/**/*.csv
